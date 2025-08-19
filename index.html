@@ -68,7 +68,7 @@
         <!-- Mouse -->
         <article class="card product" data-images="mouse1" data-title="Logitech G502" data-price="80" data-desc="Hero sensor • 11 programmable buttons • Adjustable weight.">
           <div class="thumb">
-            <img src="assets/images/mouse1/pic1.jpeg" alt="Logitech G502">
+            <img src="assets/images/mouse1/pic1.webp" alt="Logitech G502">
           </div>
           <h3>Logitech G502</h3>
           <p class="desc">Hero sensor • 11 programmable buttons • Adjustable weight.</p>
@@ -88,7 +88,7 @@
         <!-- Custom PC -->
         <article class="card product" data-images="custompc1" data-title="Nova-5090 Ultimate" data-price="2500" data-desc="RTX-class GPU • i9 • 32GB • 2TB NVMe • Custom loop cooling.">
           <div class="thumb">
-            <img src="assets/images/custompc1/pic1.jpeg" alt="Nova-5090 Ultimate">
+            <img src="assets/images/custompc1/pic1.jpg" alt="Nova-5090 Ultimate">
           </div>
           <h3>Nova-5090 Ultimate</h3>
           <p class="desc">RTX-class GPU • i9 • 32GB • 2TB NVMe • Custom loop cooling.</p>
@@ -185,7 +185,7 @@
           <a href="products.html#pc" class="btn btn-primary">Pre-order</a>
         </div>
         <div class="spot-right">
-          <img src="assets/images/custompc1/pic3.jpeg" alt="Nova-5090" class="spot-img">
+          <img src="assets/images/custompc1/pic3.png" alt="Nova-5090" class="spot-img">
         </div>
       </div>
     </section>
@@ -220,5 +220,40 @@
       <div class="legal muted">© 2025 Arcade Forge — Demo site</div>
     </div>
   </footer>
+  <!-- 🔥 Preload fix -->
+  <script>
+    const imagesToPreload = [
+      "assets/images/headset1/pic1.webp",
+      "assets/images/headset1/pic2.webp",
+      "assets/images/headset1/pic3.jpg",
+      "assets/images/headset1/pic4.jpg",
+      "assets/images/headset1/pic5.webp",
+      "assets/images/headset2/pic1.jpg",
+      "assets/images/headset2/pic2.webp",
+      "assets/images/headset2/pic3.webp",
+      "assets/images/headset2/pic4.webp",
+      "assets/images/headset2/pic5.webp",
+      "assets/images/keyboard1/pic1.jpg",
+      "assets/images/keyboard1/pic2.webp",
+      "assets/images/keyboard1/pic3.webp",
+      "assets/images/keyboard1/pic4.jpg",
+      "assets/images/keyboard1/pic5.jpg",
+      "assets/images/mouse1/pic1.webp",
+      "assets/images/mouse1/pic2.png",
+      "assets/images/mouse1/pic3.webp",
+      "assets/images/mouse1/pic4.jpg",
+      "assets/images/mouse1/pic5.jpg",
+      "assets/images/custompcs1/pic1.jpg",
+      "assets/images/custompcs1/pic2.jpg",
+      "assets/images/custompcs1/pic3.png",
+      "assets/images/custompcs1/pic4.jpg",
+      "assets/images/custompcs1/pic5.jpg"
+    ];
+
+    imagesToPreload.forEach(src => {
+      const img = new Image();
+      img.src = src;
+    });
+  </script>
 </body>
 </html>

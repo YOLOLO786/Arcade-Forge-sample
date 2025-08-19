@@ -179,3 +179,19 @@ function initForms(){
     });
   }
 }
+// Ensure images are preloaded properly
+document.addEventListener("DOMContentLoaded", () => {
+  const images = document.querySelectorAll("img");
+
+  images.forEach((img) => {
+    // Preload the image
+    const src = img.getAttribute("src");
+    if (src) {
+      const preload = new Image();
+      preload.src = src;
+      preload.onload = () => {
+        img.classList.add("loaded");
+      };
+    }
+  });
+});
