@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arcade Forge — Home</title>
+  <meta name="description" content="Arcade Forge sample store — custom PCs, headsets, keyboards, mice & accessories." />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body class="page ready">
+
+  <!-- NAV -->
+  <header class="nav shell">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo/arcadeforge.png" alt="Arcade Forge logo" class="brand-logo">
+      <span class="brand-title">Arcade Forge</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">All Products</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#features">Features</a>
+      <a href="#contact" class="btn-contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO / OPENING ANIMATION -->
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-inner shell">
+        <h1 class="headline">Level Up Your Setup</h1>
+        <p class="subtitle">Premium gaming gear — pro headsets, keyboards, mice and custom PCs.</p>
+
+        <div class="hero-ctas">
+          <a href="products.html#best" class="btn btn-primary">Shop Hot Items</a>
+          <a href="products.html" class="btn btn-ghost">See All Products</a>
+        </div>
+
+        <div class="hot-strip" aria-hidden="true">
+          <div class="hot-label">HOT</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOT / FEATURED ROW -->
+    <section id="featured" class="section shell">
+      <div class="section-head">
+        <h2>Hot Items — Best Sellers</h2>
+        <p class="muted">Curated picks — pro-tested and community-loved.</p>
+      </div>
+
+      <div class="grid cards-4" id="homeProducts">
+        <!-- Keyboard (uses keyboard1 images) -->
+        <article class="card product" data-images="keyboard1" data-title="Razer BlackWidow" data-price="150" data-desc="Mechanical switches • Per-key RGB • On-board macros.">
+          <div class="thumb">
+            <img src="assets/images/keyboard1/pic1.jpg" alt="Razer BlackWidow">
+          </div>
+          <h3>Razer BlackWidow</h3>
+          <p class="desc">Mechanical switches • Per-key RGB • On-board macros.</p>
+          <p class="price">$150</p>
+        </article>
+
+        <!-- Mouse -->
+        <article class="card product" data-images="mouse1" data-title="Logitech G502" data-price="80" data-desc="Hero sensor • 11 programmable buttons • Adjustable weight.">
+          <div class="thumb">
+            <img src="assets/images/mouse1/pic1.jpeg" alt="Logitech G502">
+          </div>
+          <h3>Logitech G502</h3>
+          <p class="desc">Hero sensor • 11 programmable buttons • Adjustable weight.</p>
+          <p class="price">$80</p>
+        </article>
+
+        <!-- Headset -->
+        <article class="card product" data-images="headset1" data-title="HyperX Cloud II" data-price="120" data-desc="7.1 surround • Detachable mic • Memory foam comfort.">
+          <div class="thumb">
+            <img src="assets/images/headset1/pic1.webp" alt="HyperX Cloud II">
+          </div>
+          <h3>HyperX Cloud II</h3>
+          <p class="desc">7.1 surround • Detachable mic • Memory foam comfort.</p>
+          <p class="price">$120</p>
+        </article>
+
+        <!-- Custom PC -->
+        <article class="card product" data-images="custompc1" data-title="Nova-5090 Ultimate" data-price="2500" data-desc="RTX-class GPU • i9 • 32GB • 2TB NVMe • Custom loop cooling.">
+          <div class="thumb">
+            <img src="assets/images/custompc1/pic1.jpeg" alt="Nova-5090 Ultimate">
+          </div>
+          <h3>Nova-5090 Ultimate</h3>
+          <p class="desc">RTX-class GPU • i9 • 32GB • 2TB NVMe • Custom loop cooling.</p>
+          <p class="price">$2500</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURES / SERVICES / ABOUT -->
+    <section id="features" class="section shell">
+      <div class="two-col">
+        <div>
+          <h2>Why Arcade Forge</h2>
+          <ul class="features-list">
+            <li>Pro-grade hardware & QA</li>
+            <li>Custom liquid-cooled builds</li>
+            <li>Lifetime tech support</li>
+            <li>Fast worldwide shipping</li>
+          </ul>
+        </div>
+        <div>
+          <h2 id="services">Services</h2>
+          <ul class="features-list">
+            <li>Custom PC design & build</li>
+            <li>Accessory bundles & discounts</li>
+            <li>On-demand optimization & tuning</li>
+            <li>Warranty & returns</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SMALL ABOUT -->
+    <section id="about" class="section shell">
+      <h2>About</h2>
+      <p class="muted">Arcade Forge is a sample gaming tech storefront showcasing modern UI, product interactions, and pro-style presentation.</p>
+    </section>
+
+    <!-- REVIEWS / TESTIMONIALS -->
+    <section class="section shell">
+      <h2>Reviews & Testimonials</h2>
+      <div class="reviews" id="reviews">
+        <div class="review">“The Nova-5090 is a beast. Best frame stability I’ve seen.” — @FrameGod</div>
+        <div class="review">“Comfortable headset for streaming marathons.” — @StreamQueen</div>
+        <div class="review">“Keyboard actuations felt buttery and precise.” — @MacroMaster</div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section shell contact-section">
+      <div class="contact-grid">
+        <div class="contact-card card">
+          <h2>Contact Us</h2>
+          <form id="contactForm" class="form">
+            <input name="name" placeholder="Your name" required>
+            <input name="email" type="email" placeholder="Email address" required>
+            <textarea name="message" rows="4" placeholder="Message" required></textarea>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p id="contactStatus" class="form-msg" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="info-card card">
+          <h3>Help & Location</h3>
+          <p>📍 Arcade Forge HQ — Tech Park, Your City</p>
+          <p>📞 Help Center: +1 (555) 123-4567</p>
+          <p>📧 support@arcade-forge.example</p>
+
+          <div class="socials small">
+            <!-- Inline SVG icons for crisp logos -->
+            <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter" class="social-link">
+              <svg viewBox="0 0 24 24" class="social-svg"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.29 4.29 0 0 0 1.88-2.37 8.59 8.59 0 0 1-2.72 1.04A4.28 4.28 0 0 0 12.1 9.1 12.15 12.15 0 0 1 3.15 5.1a4.28 4.28 0 0 0 1.32 5.71 4.25 4.25 0 0 1-1.94-.54v.05c0 2.07 1.47 3.8 3.43 4.2a4.29 4.29 0 0 1-1.93.07 4.29 4.29 0 0 0 4 2.97A8.6 8.6 0 0 1 2 19.54a12.14 12.14 0 0 0 6.57 1.93c7.88 0 12.2-6.53 12.2-12.19 0-.19-.01-.38-.02-.57A8.7 8.7 0 0 0 24 6.5a8.47 8.47 0 0 1-2.54.7z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="social-link">
+              <svg viewBox="0 0 24 24" class="social-svg"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 .001 10.001A5 5 0 0 0 12 7zm6.5-1.7a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 9.5A2.5 2.5 0 1 1 9.5 12 2.5 2.5 0 0 1 12 9.5z"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="social-link">
+              <svg viewBox="0 0 24 24" class="social-svg"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7h-2.1V12h2.1V9.7c0-2.1 1.2-3.3 3.1-3.3.9 0 1.8.16 1.8.16v2h-1c-1 0-1.3.6-1.3 1.2V12h2.3l-.37 2.9H13V22A10 10 0 0 0 22 12z"/></svg>
+            </a>
+            <a href="https://discord.com" target="_blank" rel="noopener" aria-label="Discord" class="social-link">
+              <svg viewBox="0 0 24 24" class="social-svg"><path d="M20.3 4.4A18 18 0 0 0 16 3l-.2.4a15.6 15.6 0 0 1 3.1 1.1 12.5 12.5 0 0 0-9.8 0A15.6 15.6 0 0 1 12 3l-.2-.4A18 18 0 0 0 7.7 4.5C3.2 10.5 2 16.2 2 16.2a18 18 0 0 0 5.6 2.8l.4-.7a12.1 12.1 0 0 1-2.9-1.5l.7.4a13.6 13.6 0 0 0 12.4 0l.7-.4a12.1 12.1 0 0 1-2.9 1.5l.4.7A18 18 0 0 0 22 16.2S20.8 10.5 20.3 4.4zM9.6 14.3c-.8 0-1.5-.7-1.5-1.6s.7-1.6 1.5-1.6S11 12 11 12.8s-.6 1.5-1.4 1.5zm4.8 0c-.8 0-1.5-.7-1.5-1.6s.7-1.6 1.5-1.6 1.5.7 1.5 1.6-.6 1.6-1.5 1.6z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / spotlight -->
+    <section class="section shell">
+      <div class="spotlight card">
+        <div class="spot-left">
+          <h3>Spotlight: Nova-5090</h3>
+          <p class="muted">Limited edition — pre-orders closing soon. Custom liquid loops and overclock tuning included.</p>
+          <a href="products.html#pc" class="btn btn-primary">Pre-order</a>
+        </div>
+        <div class="spot-right">
+          <img src="assets/images/custompc1/pic3.jpeg" alt="Nova-5090" class="spot-img">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div>
+          <strong>Arcade Forge</strong>
+          <p class="muted">Premium gaming gear & custom builds.</p>
+        </div>
+        <div>
+          <strong>Quick Links</strong>
+          <ul class="muted">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html#headset">Headsets</a></li>
+            <li><a href="products.html#keyboard">Keyboards</a></li>
+            <li><a href="products.html#mouse">Mice</a></li>
+            <li><a href="products.html#pc">Custom PCs</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Achievements</strong>
+          <ul class="muted">
+            <li>🏆 500+ Builds Completed</li>
+            <li>⚙️ Lifetime Tech Support</li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal muted">© 2025 Arcade Forge — Demo site</div>
+    </div>
+  </footer>
+</body>
+</html>
